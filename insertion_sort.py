@@ -7,3 +7,4 @@ def insertion_sort(nums: list[int]) -> list[int]:
             j -= 1
     return nums
             
+    
